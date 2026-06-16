@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+<title>Gilda Generator</title>
+<link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="app__header">
+      <span class="skewer" aria-hidden="true">🫒</span>
+      <h1>Gilda Generator</h1>
+      <p class="subtitle">encuentra tu gilda perfecta</p>
+    </header>
+
+    <main id="chat" class="chat" aria-live="polite"></main>
+
+    <div id="options" class="options"></div>
+
+    <form id="composer" class="composer">
+      <input
+        id="input"
+        type="text"
+        placeholder="escribe tu respuesta..."
+        autocomplete="off"
+      />
+      <button type="submit" id="sendBtn" aria-label="enviar">↵</button>
+    </form>
+
+    <button id="startBtn" class="btn btn--primary btn--start">empezar</button>
+    <button id="anotherBtn" class="btn btn--accent btn--hidden">dame otra 🫒</button>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
